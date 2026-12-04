@@ -10,6 +10,12 @@ A local workbench that turns a generated game-screen concept into reusable backg
 
 The screen above is a real `screen:snapshot` output assembled from the bundled [Sky Port Atlas HOME sample](examples/sky-port-home/), using 51 separate PNG assets plus runtime overlays. It is not a flattened mockup pasted into the preview.
 
+## ユーザーガイド / User Guide
+
+[ユーザーガイドを開く](docs/)と、完成例、デモの起動、制作フロー、品質チェックをGitHub上で確認できます。装飾付きボタンの調整は[文字余白の比較](docs/#装飾付きボタンに文字を載せる)を参照してください。
+
+The [user guide](docs/) links to the bundled demo, production workflow, quality checks, and a [visual comparison of text margins on decorated buttons](docs/#装飾付きボタンに文字を載せる).
+
 ## 30秒で分かる制作ループ / The 30-Second Workflow
 
 ```text

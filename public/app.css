@@ -837,6 +837,12 @@ textarea {
   image-rendering: auto;
 }
 
+.show-text-slots[data-view-mode="generated"] .screen-text-slot {
+  outline: 2px dashed #8ff7ff;
+  outline-offset: -2px;
+  box-shadow: inset 0 0 0 3px rgba(0, 0, 0, 0.75);
+}
+
 .screen-layer.is-outside-composition {
   opacity: 0.28;
   filter: saturate(0.58) brightness(0.72);

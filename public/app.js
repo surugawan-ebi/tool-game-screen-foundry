@@ -2139,6 +2139,7 @@ function renderScreen() {
     }
     const image = document.createElement("img");
     image.className = "screen-layer";
+    image.classList.toggle("screen-text-slot", Boolean(layer.isTextOverlay));
     if (selectedPlacementIds) {
       image.classList.toggle("is-outside-composition", !selectedPlacementIds.has(layer.placementId));
       image.classList.toggle("is-selected-composition-layer", selectedPlacementIds.has(layer.placementId));
@@ -3971,3 +3972,7 @@ setFlowStep("load");
 setWorkspaceTab(readSavedWorkspaceTab(), { persist: false });
 renderReferenceQualityPanel();
 bootWorkspace();
+
+document.getElementById("showTextSlots").addEventListener("change", (event) => {
+  elements.screenCanvasWrap.classList.toggle("show-text-slots", event.currentTarget.checked);
+});

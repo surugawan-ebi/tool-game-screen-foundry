@@ -152,6 +152,16 @@ npm run validate:project -- /path/to/creative [screen-id]
 
 This validates renderability, composition groups, and layout quality: overlap padding between stacked assets, text slot fit at the declared font size, and horizontal/vertical guide-line alignment. Fix `fail` checks; treat `warn` checks as review items.
 
+In the app, select 生成後 and turn on 生成後の文字枠を表示 to compare runtime text slots with the actual artwork. `overlay_overlaps_frame` warns when a slot targeting a composition root enters its explicitly declared `frameInset`. Check baked decoration in the finished artwork even when there is no warning, especially after regenerating an asset.
+
+### Fit text to decorated controls
+
+- Accept a user-selected text margin percentage for each button or reuse one setting across a button family. If unspecified, start at 20%. Record the chosen value with the layout decisions so the fit can be reproduced.
+- Reserve a usable rectangle inside the actual artwork, excluding the frame, ornaments, and icons. Recheck it after regenerating the artwork.
+- Apply the percentage to the usable width and height separately, dividing the reserved space equally between opposite edges. At 20%, inset each side by 10% of its axis and use the remaining 80% for the runtime text slot.
+- Write the resulting rectangle to the overlay's target-relative `slot` and keep the absolute geometry in sync. Choose the largest readable font size that fits the width and height with the intended font, line height, spacing, and longest expected label. Check the actual rendering as well as `validate:project`.
+- To compare how tightly text can fit, render 20%, 10%, and 4% with the same artwork, usable rectangle, and label. Keep the selected setting for the final screen.
+
 Render an assembled screen for visual review without opening the app:
 
 ```sh
