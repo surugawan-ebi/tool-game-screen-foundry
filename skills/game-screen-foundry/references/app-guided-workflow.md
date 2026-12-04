@@ -8,7 +8,7 @@ Run `npm run desktop` or use the platform launcher, then load `/path/to/creative
 
 ## Work Order
 
-1. Use ワイヤーフレーム作成 to fix structure, content slots, and frame insets.
+1. After concept approval and before drawing, prepare the [screen-specific checklist](review-gates.md#create-the-screens-checklist-before-the-first-wireframe). Use ワイヤーフレーム作成 to fix structure, content slots, and frame insets. Complete the [wireframe review and correction loop](wireframe-review-checklist.md) before asset handoff.
 2. Save screen JSON before image generation.
 3. Generate or re-import PNGs, then inspect the generated view.
 4. Lock accepted assets and queue only assets with concrete findings.

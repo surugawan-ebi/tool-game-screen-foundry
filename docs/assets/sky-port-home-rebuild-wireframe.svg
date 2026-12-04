@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs><pattern id="frame_hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(255,255,255,0.38)" stroke-width="1.6"/></pattern></defs>
+<rect x="0" y="0" width="1280" height="720" fill="#141a21"/>
+<rect x="0.5" y="0.5" width="1279" height="719" fill="hsl(212, 42%, 24%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="4" y="14" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">backdrop</text>
+<rect x="570.5" y="421.5" width="139" height="69" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="574" y="435" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">helm_crown</text>
+<rect x="23.5" y="14.5" width="304" height="66" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="27" y="28" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">header_profile</text>
+<rect x="414.5" y="15.5" width="191" height="37" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="418" y="29" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">resource_0</text>
+<rect x="624.5" y="15.5" width="191" height="37" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="628" y="29" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">resource_1</text>
+<rect x="834.5" y="15.5" width="192" height="37" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="838" y="29" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">resource_2</text>
+<rect x="1050.5" y="6.5" width="64" height="59" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1054" y="20" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mail</text>
+<rect x="1125.5" y="6.5" width="64" height="59" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1129" y="20" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">notice</text>
+<rect x="1201.5" y="6.5" width="64" height="59" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1205" y="20" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">menu</text>
+<rect x="58.5" y="154.5" width="294" height="229" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="62" y="168" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">profile</text>
+<rect x="436.5" y="159.5" width="386" height="136" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="440" y="173" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">event_art</text>
+<rect x="910.5" y="155.5" width="331" height="246" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="914" y="169" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">missions</text>
+<rect x="63.5" y="462.5" width="282" height="101" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="67" y="476" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">gift</text>
+<rect x="935.5" y="462.5" width="282" height="101" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="939" y="476" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">gacha</text>
+<rect x="456.5" y="456.5" width="367" height="122" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="460" y="470" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">depart</text>
+<rect x="3.5" y="613.5" width="1273" height="95" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="7" y="627" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">dock</text>
+<rect x="6.5" y="6.5" width="107" height="94" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="10" y="20" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">anchor</text>
+<rect x="423.5" y="21.5" width="25" height="25" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="569.5" y="19.5" width="28" height="28" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="633.5" y="21.5" width="25" height="25" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="779.5" y="19.5" width="28" height="28" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="844.5" y="21.5" width="25" height="25" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="989.5" y="19.5" width="28" height="28" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1068.5" y="21.5" width="28" height="28" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1143.5" y="21.5" width="28" height="28" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1219.5" y="21.5" width="28" height="28" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="118.5" y="140.5" width="182" height="34" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="122" y="154" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">profile_header</text>
+<rect x="76.5" y="178.5" width="90" height="95" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="80" y="192" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">rank_crest</text>
+<rect x="428.5" y="152.5" width="399" height="148" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="432" y="166" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">event_frame</text>
+<rect x="583.5" y="310.5" width="9" height="10" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="605.5" y="310.5" width="10" height="10" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="627.5" y="310.5" width="10" height="10" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="649.5" y="310.5" width="10" height="10" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="671.5" y="310.5" width="10" height="10" fill="hsl(212, 42%, 40%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="920.5" y="162.5" width="309" height="34" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="924" y="176" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mission_head</text>
+<rect x="59.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="63" y="630" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">nav_0</text>
+<rect x="294.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="298" y="630" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">nav_1</text>
+<rect x="529.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="533" y="630" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">nav_2</text>
+<rect x="764.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="768" y="630" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">nav_3</text>
+<rect x="999.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1003" y="630" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">nav_4</text>
+<rect x="1099.5" y="9.5" width="12" height="13" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1174.5" y="9.5" width="12" height="13" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1249.5" y="9.5" width="13" height="13" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="75.5" y="281.5" width="259" height="86" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="79" y="295" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">profile_actions</text>
+<rect x="173.5" y="55.5" width="126" height="14" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="177" y="66" font-family="Menlo, monospace" font-size="8" fill="#dbe6f2" opacity="0.85">hud_xp_track</text>
+<rect x="183.5" y="242.5" width="142" height="19" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="187" y="253" font-family="Menlo, monospace" font-size="8" fill="#dbe6f2" opacity="0.85">rank_track</text>
+<rect x="425.5" y="146.5" width="121" height="34" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="429" y="160" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">event_ribbon</text>
+<rect x="926.5" y="253.5" width="299" height="1" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="926.5" y="308.5" width="299" height="1" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="59.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="63" y="630" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_0_frame</text>
+<rect x="294.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="298" y="630" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_1_frame</text>
+<rect x="529.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="533" y="630" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_2_frame</text>
+<rect x="764.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="768" y="630" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_3_frame</text>
+<rect x="999.5" y="616.5" width="221" height="87" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1003" y="630" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_4_frame</text>
+<rect x="988.5" y="366.5" width="170" height="40" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="992" y="380" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">claim_all</text>
+<rect x="176.5" y="58.5" width="76" height="8" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="188.5" y="246.5" width="65" height="11" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="83.5" y="291.5" width="51" height="49" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="87" y="305" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">profile_tile_0</text>
+<rect x="148.5" y="291.5" width="50" height="49" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="152" y="305" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">profile_tile_1</text>
+<rect x="212.5" y="291.5" width="50" height="49" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="216" y="305" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">profile_tile_2</text>
+<rect x="276.5" y="291.5" width="51" height="49" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="280" y="305" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">profile_tile_3</text>
+<rect x="929.5" y="230.5" width="198" height="12" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1141.5" y="206.5" width="78" height="35" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1145" y="220" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mission_0_button</text>
+<rect x="929.5" y="286.5" width="139" height="12" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1141.5" y="261.5" width="78" height="35" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1145" y="275" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mission_1_button</text>
+<rect x="1087.5" y="260.5" width="45" height="38" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1091" y="274" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mission_1_reward</text>
+<rect x="929.5" y="341.5" width="139" height="12" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1141.5" y="316.5" width="78" height="35" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1145" y="330" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mission_2_button</text>
+<rect x="1087.5" y="315.5" width="45" height="38" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1091" y="329" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">mission_2_reward</text>
+<rect x="78.5" y="454.5" width="108" height="108" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="82" y="468" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">gift_icon</text>
+<rect x="1079.5" y="454.5" width="108" height="108" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1083" y="468" font-family="Menlo, monospace" font-size="11" fill="#dbe6f2" opacity="0.85">gacha_icon</text>
+<rect x="614.5" y="536.5" width="52" height="49" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="618" y="550" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">depart_seal</text>
+<rect x="80.5" y="630.5" width="64" height="53" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="84" y="644" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_0_icon</text>
+<rect x="315.5" y="630.5" width="64" height="53" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="319" y="644" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_1_icon</text>
+<rect x="550.5" y="630.5" width="64" height="53" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="554" y="644" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_2_icon</text>
+<rect x="785.5" y="630.5" width="64" height="53" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="789" y="644" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_3_icon</text>
+<rect x="1020.5" y="630.5" width="64" height="53" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<text x="1024" y="644" font-family="Menlo, monospace" font-size="11" fill="#22303f" opacity="0.85">nav_4_icon</text>
+<rect x="94.5" y="301.5" width="29" height="28" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="158.5" y="301.5" width="29" height="28" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="223.5" y="301.5" width="29" height="28" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="287.5" y="301.5" width="29" height="28" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="932.5" y="233.5" width="192" height="6" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1099.5" y="262.5" width="20" height="20" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="1099.5" y="317.5" width="20" height="20" fill="hsl(212, 42%, 72%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="299.5" y="457.5" width="31" height="32" fill="hsl(212, 42%, 56%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="154.5" y="601.5" width="31" height="31" fill="hsl(212, 42%, 88%)" stroke="rgba(255,255,255,0.55)" stroke-width="1"/>
+<rect x="119" y="21" width="176" height="28" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="121" y="43.05" text-anchor="start" font-family="'Hiragino Sans', sans-serif" font-size="23" fill="#ffd88a">航路管理者</text>
+<rect x="119" y="51" width="53" height="25" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="121" y="68.75" text-anchor="start" font-family="'Hiragino Sans', sans-serif" font-size="15" fill="#ffd88a">Lv. 28</text>
+<rect x="257" y="56" width="39" height="13" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="276.5" y="66.7" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="12" fill="#ffd88a">62%</text>
+<rect x="455" y="21" width="107" height="25" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="508.5" y="40.849999999999994" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="21" fill="#ffd88a">120/120</text>
+<rect x="576" y="22" width="15" height="22" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="583.5" y="39.3" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="18" fill="#ffd88a">+</text>
+<rect x="664" y="21" width="108" height="25" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="718" y="40.849999999999994" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="21" fill="#ffd88a">2,450</text>
+<rect x="785" y="22" width="16" height="22" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="793" y="39.3" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="18" fill="#ffd88a">+</text>
+<rect x="875" y="21" width="107" height="25" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="928.5" y="40.849999999999994" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="21" fill="#ffd88a">128,750</text>
+<rect x="996" y="22" width="15" height="22" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1003.5" y="39.3" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="18" fill="#ffd88a">+</text>
+<rect x="139" y="145" width="142" height="24" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="210" y="162.95" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="17" fill="#ffd88a">プレイヤー情報</text>
+<rect x="173" y="188" width="106" height="25" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="226" y="205.75" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="15" fill="#ffd88a">航路ランク</text>
+<rect x="171" y="211" width="147" height="31" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="244.5" y="233.15" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="19" fill="#ffd88a">ブロンズIII</text>
+<rect x="201" y="247" width="109" height="12" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="255.5" y="256.85" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">480/1,000</text>
+<rect x="80" y="344" width="58" height="19" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="109" y="357.35" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">実績</text>
+<rect x="145" y="344" width="57" height="19" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="173.5" y="357.35" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">図鑑</text>
+<rect x="209" y="344" width="57" height="19" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="237.5" y="357.35" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">ランキング</text>
+<rect x="273" y="344" width="58" height="19" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="302" y="357.35" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">フレンド</text>
+<rect x="440" y="151" width="70" height="24" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="475" y="168.95" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="17" fill="#ffd88a">開催中！</text>
+<rect x="524" y="197" width="233" height="47" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="640.5" y="233.45" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="37" fill="#ffd88a">青空交易祭</text>
+<rect x="518" y="245" width="253" height="24" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="644.5" y="262.25" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="15" fill="#ffd88a">限定スキンや豪華報酬をGET！</text>
+<rect x="940" y="166" width="119" height="24" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="942" y="184.3" text-anchor="start" font-family="'Hiragino Sans', sans-serif" font-size="18" fill="#ffd88a">デイリー任務</text>
+<rect x="1079" y="168" width="70" height="20" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1147" y="181.85" text-anchor="end" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">リセットまで</text>
+<rect x="1158" y="168" width="55" height="20" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1211" y="181.85" text-anchor="end" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">12:34:56</text>
+<rect x="929" y="204" width="173" height="21" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="931" y="219.05" text-anchor="start" font-family="'Hiragino Sans', sans-serif" font-size="13" fill="#ffd88a">デイリーログイン</text>
+<rect x="1101" y="205" width="31" height="20" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1130" y="219.55" text-anchor="end" font-family="'Hiragino Sans', sans-serif" font-size="13" fill="#ffd88a">1/1</text>
+<rect x="1146" y="211" width="70" height="26" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1181" y="229.6" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="16" fill="#ffd88a">受け取る</text>
+<rect x="929" y="260" width="173" height="20" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="931" y="274.55" text-anchor="start" font-family="'Hiragino Sans', sans-serif" font-size="13" fill="#ffd88a">艦隊を1回出航させる</text>
+<rect x="972" y="286" width="52" height="13" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="998" y="296.35" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">0/1</text>
+<rect x="1146" y="266" width="70" height="26" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1181" y="284.6" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="16" fill="#ffd88a">移動</text>
+<rect x="1092" y="283" width="36" height="12" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1110" y="292.15" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="9" fill="#ffd88a">×30</text>
+<rect x="929" y="315" width="173" height="20" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="931" y="329.55" text-anchor="start" font-family="'Hiragino Sans', sans-serif" font-size="13" fill="#ffd88a">ショップで1回購入する</text>
+<rect x="972" y="341" width="52" height="13" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="998" y="351.35" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="11" fill="#ffd88a">0/1</text>
+<rect x="1146" y="321" width="70" height="26" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1181" y="339.6" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="16" fill="#ffd88a">移動</text>
+<rect x="1092" y="338" width="36" height="12" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1110" y="347.15" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="9" fill="#ffd88a">×10,000</text>
+<rect x="1003" y="373" width="141" height="26" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1073.5" y="391.95" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="17" fill="#ffd88a">すべて受け取る</text>
+<rect x="196" y="477" width="130" height="40" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="261" y="506.8" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="28" fill="#ffd88a">ギフト</text>
+<rect x="196" y="518" width="131" height="19" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="261.5" y="532.75" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="15" fill="#ffd88a">受け取り可能</text>
+<rect x="944" y="477" width="130" height="40" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1009" y="506.8" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="28" fill="#ffd88a">ガチャ</text>
+<rect x="944" y="518" width="131" height="19" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1009.5" y="532.75" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="15" fill="#ffd88a">新しい出会いが</text>
+<rect x="944" y="537" width="131" height="20" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1009.5" y="552.25" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="15" fill="#ffd88a">待っています</text>
+<rect x="306" y="461" width="19" height="24" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="315.5" y="479.65" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="19" fill="#ffd88a">3</text>
+<rect x="544" y="490" width="188" height="54" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="638" y="532.4" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="44" fill="#ffd88a">出航する</text>
+<rect x="161" y="641" width="110" height="37" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="216" y="667.9" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="24" fill="#ffd88a">ホーム</text>
+<rect x="396" y="641" width="110" height="37" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="451" y="667.9" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="24" fill="#ffd88a">艦隊</text>
+<rect x="631" y="641" width="110" height="37" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="686" y="667.9" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="24" fill="#ffd88a">ショップ</text>
+<rect x="866" y="641" width="110" height="37" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="921" y="667.9" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="24" fill="#ffd88a">任務</text>
+<rect x="1101" y="641" width="110" height="37" fill="none" stroke="rgba(255,196,90,0.8)" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="1156" y="667.9" text-anchor="middle" font-family="'Hiragino Sans', sans-serif" font-size="24" fill="#ffd88a">設定</text>
+</svg>

@@ -205,10 +205,12 @@ npm run profile:reference -- /path/to/assets/purchased/organized --out /path/to/
 - `autonomous`: AIがCLIと標準imagegen Skillを使い、アプリを表示せずに一定回数まで改善する。
 - `hybrid`: AIが自律フローで初稿を作り、ユーザーが同じprojectをアプリで仕上げる。
 
+新規画面では、ユーザーが一枚絵を確認・承認した後に、ワイヤーフレームと素材要件を作ります。素材生成に入る前に、[ワイヤー専用チェック](../skills/game-screen-foundry/references/wireframe-review-checklist.md)で一枚絵との比較と修正を行います。標準では初回を含めて最大5回確認し、構成差が残る場合は素材生成を保留します。初回の完成プレビューを提示するまでに、素材生成・採用、実合成、承認済みの一枚絵との比較、指摘箇所の修正と再撮影を、セッションの上限内で繰り返します。承認が必要な変更や解消できない問題があれば、その時点で相談します。比較の観点は[画面レビューチェックリスト](../skills/game-screen-foundry/references/screen-review-checklist.md)を参照してください。
+
 自律セッションの最小フロー:
 
 ```sh
-npm run agent:session -- start /path/to/creative home --mode autonomous --max-iterations 3
+npm run agent:session -- start /path/to/creative home --mode autonomous --max-iterations 5
 npm run validate:project -- /path/to/creative home
 npm run structure:preview -- /path/to/creative home --out /tmp/home-structure.svg
 npm run imagegen:handoff -- /path/to/creative home

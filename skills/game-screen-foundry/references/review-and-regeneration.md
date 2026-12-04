@@ -21,6 +21,36 @@ inside the declared `contentInset`/`minChildInset`; full-width child content
 touching the parent frame is usually a quality failure unless it is an explicit
 decorative overhang modeled as a visual layer.
 
+Before adoption, apply the [review gate decision rules](review-gates.md) and [Control Geometry, Text and Decoration](control-geometry-and-decoration.md#verify-candidate-assets-and-assembled-states). Compare each new sprite at its final size with the approved boundary, quiet lane, and base footprint. If a visual check fails after the mechanical import succeeds, keep the asset unapproved and record a correction.
+
+## Source-to-placement scaling gate
+
+`validate:project` checks the adopted PNG against its placement. If a crop was forced into the target width and height before adoption, the validator can report native-size success because it only sees the resulting PNG. Inspect both sides of that boundary.
+
+| Stage | Prohibited operation and required evidence |
+| --- | --- |
+| Generation and extraction | For a fixed-size asset, do not force the crop to fit the placement or use unequal horizontal and vertical scale factors. Do not crop into visible pixels to fake a compatible silhouette. Measure the source canvas and intended sprite crop or visible bounds. Transparent-gutter trimming and transparent padding can keep source pixels unchanged when permitted by the job. Verify body and decoration coverage after either operation. |
+| Postprocess and adoption | Reject resampling that only makes the dimension check pass. For a permitted offline downsample, keep one scale factor and verify the visible proportions in the resulting fixed-size PNG. This applies equally to image tools, scripts, atlas packers, and automatic resize during adoption. Record source, crop, operation, output dimensions, and whether both axes changed. Compare the visible bounds, corner geometry and border thickness at native size. When the permitted operations cannot produce the required footprint, regenerate. |
+| Placement and state variants | Do not stretch, enlarge or shrink fixed-size PNGs to fit their placement, or change the base scale when a marker or a state skin is present. Verify PNG dimensions against each placement, and compare the visible body, corners, frame width and attachment guides across states. Mechanical success on uniform downscaling or native-size match does not prove the project policy or the earlier preparation steps were followed. |
+
+At wire review, record the relevant final-size constraints: visible body and optical center, frame width and corner geometry, content clearance, or illustration subjects that must stay in view. Use the approved concept and sibling assets to set these constraints. Keep state markers and text on their own layers.
+
+| Asset family | Preparation when generation misses the final size | Adoption check |
+| --- | --- | --- |
+| Icons and badges | Extract the visible sprite. Uniformly downsample a larger source and add transparent padding to the final canvas. Fit the visible silhouette using the family's guides. | Compare the sprites together at display size. Check visible bounds, optical center, edge weight, and separation from text. |
+| Frames, rails, and panel shells | Build at final size from original-pixel corners and straight sections. Extend only straight sections or tile suitable material. Keep frame, face, and optional decoration separate where their roles differ. Use declared `nine_slice` or `tile` only where suited to the asset and permitted by the project. | Measure the four straight sides, inspect corners and the content inset, and compare bare and decorated states. |
+| Backgrounds and illustrations | Crop at original pixel scale when the approved composition fits. If a larger crop is needed to retain the subjects, use the target aspect ratio and uniformly downsample the crop when the project permits it. Regenerate for the intended crop if the subjects or text lane cannot be preserved. | Compare the composition at display size. Verify the size and position of the subjects and the quiet area behind text. |
+
+Record permitted methods per project or asset family in the brief or review record. An existing family decision covers matching assets. Follow stricter project restrictions and seek a project decision when a method falls outside the recorded permission. If the source needs enlargement to fill the visible footprint, request a larger candidate. Use transparent padding where the visible footprint already meets its brief.
+
+For example, a navigation frame that needs 222 × 88 px with a 4 px rim could come out with a 707 × 272 px visible body and 17–18 px edges. Fitting that body uniformly to 222 px wide would leave edges about 5–6 px thick. Build the frame at final size with 4 px edges, then compare the full row across selection states. Continue review for other asset families while a candidate is unresolved.
+
+### Frame consistency by role
+
+Set a frame width and visual treatment for each group of controls that shares a role and priority. Use the approved concept to identify the primary action and record the specific cues it uses to stand out. Compare its silhouette, frame profile, material, and each ornament’s shape and position with a crop of the approved concept at display size. Preserve those cues when improving legibility or prominence. Changes such as a new silhouette, motif, or placement of a crest require explicit approval as a direction change. Preserve the text's clear area and center it against the usable button face. Independent embellishments can extend beyond that face without shifting its label.
+
+In the actual assembly, inspect the whole screen before zooming into individual assets. Check that peers look consistent and that the primary action still reads ahead of secondary controls. Hold the asset for revision if applying the peer frame treatment weakens the primary action's approved prominence.
+
 ## Commercial Quality Bar
 
 Use purchased or licensed assets only to infer quality criteria, never to copy a
