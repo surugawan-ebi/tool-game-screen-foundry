@@ -4,11 +4,29 @@
 
 A local workbench that turns a generated game-screen concept into reusable backgrounds, panels, buttons, icons, and runtime text instead of leaving it as one flattened image.
 
-![Game Screen Foundryで51個の分離PNG素材とruntime overlayから再構成した星港アトラスのHOME画面](docs/assets/sky-port-home-assembled.png)
+## 依頼から完成まで / From Brief to Assembly
 
-上の画面は、同梱の[星港アトラス HOMEサンプル](examples/sky-port-home/)を、ツール自身の `screen:snapshot` で51個の分離PNG素材とruntime overlayから再構成した実出力です。完成画面を1枚の画像として貼ったものではありません。
+**1. 画面の要件 / Screen brief**
 
-The screen above is a real `screen:snapshot` output assembled from the bundled [Sky Port Atlas HOME sample](examples/sky-port-home/), using 51 separate PNG assets plus runtime overlays. It is not a flattened mockup pasted into the preview.
+> 空に浮かぶ港を拠点に、船団を編成して探索や交易へ向かうゲームのホーム画面。上部にステータス、左にプロフィール、中央にイベント、右にデイリー任務。ギフトとガチャも見せつつ、中央下の「出航する」を一番目立たせる。下端からホーム、艦隊、ショップ、任務、設定へ移動できるようにする。
+
+初期公開から残る[画面意図と要件メモ](examples/sky-port-home/key-visual.md)を、依頼形式に整理しています。
+
+**2. 一枚絵 / Concept** — 蒼空と真鍮の世界観、主要なパネルの位置、出航の優先度を決めた画面案です。
+
+[![星港アトラスのHOMEを描いた一枚絵](examples/sky-port-home/key-visual.png)](examples/sky-port-home/key-visual.png)
+
+**3. ワイヤーフレーム / Wireframe** — 一枚絵を、外枠・見出し・アイコン・ボタン・文字枠に分解し、Foundryで配置と重なりを確認します。
+
+[![星港アトラスの配置と文字枠のワイヤーフレーム](docs/assets/sky-port-home-rebuild-wireframe.svg)](docs/assets/sky-port-home-rebuild-wireframe.svg)
+
+**4. 素材を配置した実画面 / Assembly** — 背景、イベント絵、パネル、ボタン、アイコンを分け、PNG 60点を86箇所に配置し、47件の実行時テキストを重ねたFoundryの実出力です。
+
+[![新規の分離PNGと実行時テキストで合成した星港アトラスのHOME画面](docs/assets/sky-port-home-rebuild-assembled.png)](docs/assets/sky-port-home-rebuild-assembled.png)
+
+[画像付きの制作記録](docs/sky-port-home-case-study.md)で、初回合成からの変化と、承認画像に合わせた出航ボタンの修正を確認できます。[仕様・分離素材・再現手順](examples/sky-port-home-rebuild/)も同梱しています。
+
+The [visual case study](docs/sky-port-home-case-study.md) shows the review passes and revisions. The [bundled sample](examples/sky-port-home-rebuild/) includes 60 PNG assets and 47 runtime text layers.
 
 ## ユーザーガイド / User Guide
 
@@ -183,7 +201,7 @@ Autonomous work is bounded. Each session records its iteration limit, approval p
 ```sh
 # セッション開始 / Start a bounded session
 npm run agent:session -- start /path/to/game-repo/creative home \
-  --mode autonomous --max-iterations 3 --approval major_changes
+  --mode autonomous --max-iterations 5 --approval major_changes
 
 # アプリ非表示で完成画面をPNG化 / Capture the assembled screen without opening the app
 npm run screen:snapshot -- /path/to/game-repo/creative home \

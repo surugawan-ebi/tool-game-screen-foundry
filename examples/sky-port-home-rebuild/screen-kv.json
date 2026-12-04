@@ -1,0 +1,8 @@
+{
+  "screenId": "home_sky_port_atlas_rebuild",
+  "screenName": "星港アトラス HOME",
+  "screenRole": "home_screen",
+  "canvasWidth": 1280,
+  "canvasHeight": 720,
+  "worldPresetId": "home_sky_port_atlas_rebuild"
+}

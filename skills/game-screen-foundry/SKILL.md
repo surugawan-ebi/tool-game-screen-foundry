@@ -41,6 +41,12 @@ narrative `creative/creative-direction.md` may supplement it but cannot replace 
   Every prompt and regeneration must refer to that brief; never replace it with a genre-based
   guess during an autonomous iteration.
 
+## From Concept Approval To The First Assembled Preview
+
+For a new screen or a redesign with an approved direction, show the full-screen concept and get the user's explicit approval of that image before starting the wireframe. Record which image was approved. When the user already approved the exact reference image, use that approval.
+
+After concept approval, [create the screen-specific checklist](references/review-gates.md#create-the-screens-checklist-before-the-first-wireframe) before drawing the first wireframe. Work through its checks individually and record the evidence. Then run the bounded [production and review loop](references/autonomous-workflow.md) before the first assembled preview: wireframe and per-part requirements → generation handoff and adoption → actual assembly → visual comparison and recorded findings → targeted correction and recapture. Use the [screen review checklist](references/screen-review-checklist.md) on each pass. Continue within the approved concept and scope until the review passes or the session hits a stop condition. Ask sooner when a change needs approval or a blocker needs the user's decision. A validator pass alone does not complete the visual review.
+
 ## Task Routing
 
 - Choosing app-guided, autonomous, or hybrid operation: read `references/operating-modes.md`.
@@ -50,6 +56,7 @@ narrative `creative/creative-direction.md` may supplement it but cannot replace 
 - Editing schema files or assembly specs: read `references/file-contract.md`.
 - Reviewing generated assets or building regeneration requests: read `references/review-and-regeneration.md`.
 - Preparing public release or repo handoff: read `references/release-quality.md`.
+- Choosing UI patterns, color roles, asset-family treatments, or content stress cases: read `references/game-ui-design-patterns.md`.
 - Deriving quality criteria from reference UI assets: read `docs/quality-rubric.md` in the repository, then use `npm run profile:reference -- <reference-root>`.
 
 Default to `hybrid` when the user does not choose a mode: build and validate the first pass autonomously, then offer the same project for detailed app editing. Use `autonomous` when the user asks the AI to proceed independently, and `guided` when they want direct control over geometry or individual settings.
@@ -62,7 +69,7 @@ Default to `hybrid` when the user does not choose a mode: build and validate the
 - Do not collapse parent frames and child UI into one image when the material spec separates them.
 - Do not overlap asset placement bounds on the same `zIndex`. The `same_layer_overlap` layout failure applies even to backgrounds, parent/child pairs, composition groups, and declared overlaps. Touching edges are allowed; intentional stacking requires different `zIndex` values and must still satisfy the other layout rules.
 - Do not bake functional surfaces (world maps, boards, list surfaces, tap targets) into background assets. Split the backdrop and the functional surface into separate assets, give the functional surface its own frame, and place tokens/markers on the surface asset.
-- Do not rely on runtime stretching. Generate every raster at its final placement pixel size. Declare `exportRequirements.scalingPolicy: "nine_slice"` with `nineSliceInsets` only when the asset family is genuinely designed for slicing and the target repository permits it; otherwise the scaling audit fails the asset.
+- Deliver fixed rasters at the final placement pixel size and render them at 1:1. If generation produces another size, follow the [source-to-placement scaling gate](references/review-and-regeneration.md#source-to-placement-scaling-gate) to choose an allowed preparation method and verify the visible footprint.
 - Do not add `allowedOverlaps`, `layerFitRules` with `minInset: 0`, or other declarations merely to make validation pass. Declarations must describe real visual intent; a layer that sits flush on a foundation root fails regardless of the declared minInset.
 - Foundation shells (docks, bottom sheets, panels, HUD plates) must declare a composition group `contentInset` matching their baked frame thickness, so the decoration budget and child-content checks reflect the real usable area. The declared inset must match the frame actually painted in the PNG — if the generated art grew a wider frame, regenerate it with the decoration budget or raise the inset and re-place children.
 - Sibling runtime lanes on one shell (HUD values, row counters) must share one lane template: same slot height, same vertical center, one font scale per rank. Intentional hierarchy (title + meta) needs a 1.4x+ font ratio. The `lane_rhythm_inconsistent` check enforces this, and the imagegen prompt declares the exact lane count so baked segment dividers match the content structure.
@@ -72,7 +79,7 @@ Default to `hybrid` when the user does not choose a mode: build and validate the
 - Do not move layout coordinates while responding to visual feedback unless the task explicitly asks for layout changes.
 - Do not commit proprietary external game assets into this tool repository.
 - Do not commit full reference profiles that contain machine-local source paths; commit only compact `qualityProfile.referenceDerived` data when needed.
-- Do not run an unbounded improvement loop. Autonomous sessions default to three iterations and must stop on `complete`, `needs_user`, or the configured maximum.
+- Do not run an unbounded improvement loop. Autonomous screen reviews default to five iterations and must stop on `complete`, `needs_user`, or the configured maximum.
 - Do not call a screen visually reviewed until the assembled `screen.png` has been inspected. JSON-only AI review is not a visual review.
 - Do not regenerate accepted or locked assets unless a recorded finding names them and the generation contract preserves their unaffected invariants.
 
@@ -107,7 +114,7 @@ Rules of thumb:
 
 For richer, project-specific targets, run `npm run profile:reference -- <purchased-asset-root>` and apply the compact profile to `worldPreset.qualityProfile.referenceDerived`; the profile now also captures outline coverage/contrast and luminance band counts from the reference set.
 
-Before postprocessing or `--adopt`, compare the job's postprocess policy with the target repository's raster rules. `postprocess:assets --apply` and adoption can remove chroma keys, trim gutters, and resample PNGs; do not use them when untouched ImageGen bytes are required. In that case regenerate invalid outputs and stop if the available adoption path would alter them. Where explicitly permitted, inspect a dry-run before applying postprocessing, then recheck the resulting dimensions, alpha, and visual invariants. A transparent asset without usable alpha must not be adopted.
+Before postprocessing or `--adopt`, compare the job's postprocess policy with the target repository's raster rules. `postprocess:assets --apply` and adoption can remove chroma keys, trim gutters, and resample PNGs; do not use them when untouched ImageGen bytes are required. In that case regenerate invalid outputs and stop if the available adoption path would alter them. Where explicitly permitted, inspect a dry-run before applying postprocessing. Stop if it would resample a fixed-size asset outside its approved policy. Recheck the resulting dimensions, alpha, and visual invariants. A transparent asset without usable alpha must not be adopted.
 
 ## Compose With The Imagegen Skill
 
@@ -134,7 +141,16 @@ Do not copy model-specific CLI commands into project JSON. They belong to the im
 
 ## Structure Preview (before generating images)
 
-Review the screen structure visually before any imagegen work:
+Use [Control Geometry, Text and Decoration](references/control-geometry-and-decoration.md) to specify text alignment, approved surface boundaries, and state decorations independently of base control geometry.
+
+When an approved full-screen concept exists, read the meaning of its UI before drawing the first wireframe. For each region, identify the player's action, visible information and states, the element hierarchy, and which visual surfaces convey those roles. Record what stays fixed, what can change, and what remains ambiguous. Use that record and the approved image as the source for the component inventory:
+
+1. Inspect every region and list the smallest meaningful UI parts before laying them out. Separate shells, icons, labels and values, badges, controls, and progress tracks and fills whenever they have their own meaning, state, action, or positioning. Keep runtime text in overlays. Decorative pixels that are part of a single shell can stay with that shell.
+2. Map each inventory item to a placement or runtime overlay, including repeated controls as separate placements even when they share an asset. For example, a currency capsule has a shell, currency icon, amount, and add button; a profile HUD has an experience track, fill, and value; a mail control keeps its mail icon and notification badge.
+3. Complete the [wireframe review and correction loop](references/wireframe-review-checklist.md) before generating individual assets. Verify that every inventoried part still has its function and meaning and that the approved layout is preserved. Fix missing parts and semantic substitutions before proceeding. If a part is ambiguous, record it and ask the user when the interpretation would change the UI.
+4. Merge or omit inventoried parts only after the user explicitly asks for that change. Record the requested change and update both the inventory and wireframe. To improve readability, adjust spacing or text slots while preserving the parts.
+
+Review the screen structure visually before generating individual assets:
 
 ```sh
 npm run structure:preview -- /path/to/creative [screen-id] --out structure.svg

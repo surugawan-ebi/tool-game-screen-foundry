@@ -29,12 +29,12 @@ test("agent session records snapshots and a resumable visual review trail", () =
       projectRoot,
       screenId: "home",
       mode: "hybrid",
-      maxIterations: 3,
       approvalPolicy: "major_changes",
       sessionId: "home-polish",
       now: new Date("2026-07-14T01:00:00.000Z")
     });
     assert.equal(session.status, "active");
+    assert.equal(session.maxIterations, 5);
     assert.equal(session.guardrails.allowLayoutChanges, false);
 
     const sourcePng = path.join(projectRoot, "source.png");

@@ -142,7 +142,7 @@ async function main() {
         projectRoot,
         screenId,
         mode: options.mode || "autonomous",
-        maxIterations: options["max-iterations"] || 3,
+        maxIterations: options["max-iterations"],
         approvalPolicy: options.approval || "major_changes"
       });
     } else {
@@ -156,7 +156,7 @@ async function main() {
           projectRoot,
           screenId,
           mode: options.mode || "autonomous",
-          maxIterations: options["max-iterations"] || 3,
+          maxIterations: options["max-iterations"],
           approvalPolicy: options.approval || "major_changes",
           sessionId: options.session
         });

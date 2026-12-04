@@ -1,0 +1,56 @@
+{
+  "id": "home_sky_port_atlas_rebuild",
+  "name": "星港アトラス",
+  "creativeDirection": {
+    "status": "approved",
+    "visualThesis": "A richly detailed but legible steampunk skyport dashboard faithful to the approved full-screen concept.",
+    "referenceMode": "reference_images",
+    "mustHave": [
+      "approved layout and hierarchy",
+      "Japanese runtime overlays",
+      "bright sky and crisp brass"
+    ],
+    "mustNotHave": [
+      "baked runtime labels",
+      "unapproved omissions",
+      "obstructed text slots"
+    ]
+  },
+  "referenceImages": [
+    {
+      "path": "../sky-port-home/key-visual.png",
+      "role": "screen_mock_reference"
+    }
+  ],
+  "moodKeywords": [
+    "蒼空",
+    "冒険",
+    "活気",
+    "航路"
+  ],
+  "shapeLanguage": "beveled mechanical forms and soft corners",
+  "materialKeywords": [
+    "真鍮",
+    "帆布",
+    "空色ガラス",
+    "生成りの紙"
+  ],
+  "lightingStyle": "sunlit illustrated sky port",
+  "detailDensity": "medium-high",
+  "palette": {
+    "primary": "#1979a4",
+    "secondary": "#ad7a37",
+    "accent": "#b93724",
+    "neutralDark": "#202734",
+    "neutralLight": "#f4e4c2"
+  },
+  "imagegenWorkflow": {
+    "mode": "codex_cli_export",
+    "jobDir": "imagegen-jobs",
+    "outputDir": "generated-assets"
+  },
+  "designRules": {
+    "craftStyle": "painterly",
+    "scalingPolicyDefault": "fixed"
+  }
+}

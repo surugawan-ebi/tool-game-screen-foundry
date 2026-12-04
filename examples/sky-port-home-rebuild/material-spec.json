@@ -1,0 +1,3358 @@
+{
+  "screenMeta": {
+    "screenId": "home_sky_port_atlas_rebuild",
+    "canvas": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "placements": [
+    {
+      "placementId": "backdrop",
+      "assetId": "sky_port",
+      "x": 640.0,
+      "y": 360.0,
+      "width": 1280,
+      "height": 720,
+      "anchor": "center",
+      "zIndex": 0
+    },
+    {
+      "placementId": "header_profile",
+      "assetId": "name_plate",
+      "x": 175.5,
+      "y": 47.5,
+      "width": 305,
+      "height": 67,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "anchor",
+      "assetId": "anchor",
+      "x": 60.0,
+      "y": 53.5,
+      "width": 108,
+      "height": 95,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "header_profile"
+    },
+    {
+      "placementId": "hud_xp_track",
+      "assetId": "hud_track",
+      "x": 236.5,
+      "y": 62.5,
+      "width": 127,
+      "height": 15,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "header_profile"
+    },
+    {
+      "placementId": "hud_xp_fill",
+      "assetId": "hud_fill",
+      "x": 214.5,
+      "y": 62.5,
+      "width": 77,
+      "height": 9,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "hud_xp_track"
+    },
+    {
+      "placementId": "resource_0",
+      "assetId": "resource_plate",
+      "x": 510.0,
+      "y": 34.0,
+      "width": 192,
+      "height": 38,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "resource_0_icon",
+      "assetId": "bolt",
+      "x": 436.0,
+      "y": 34.0,
+      "width": 26,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "resource_0"
+    },
+    {
+      "placementId": "resource_0_plus",
+      "assetId": "plus_round",
+      "x": 583.5,
+      "y": 33.5,
+      "width": 29,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "resource_0"
+    },
+    {
+      "placementId": "resource_1",
+      "assetId": "resource_plate",
+      "x": 720.0,
+      "y": 34.0,
+      "width": 192,
+      "height": 38,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "resource_1_icon",
+      "assetId": "gem",
+      "x": 646.0,
+      "y": 34.0,
+      "width": 26,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "resource_1"
+    },
+    {
+      "placementId": "resource_1_plus",
+      "assetId": "plus_round",
+      "x": 793.5,
+      "y": 33.5,
+      "width": 29,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "resource_1"
+    },
+    {
+      "placementId": "resource_2",
+      "assetId": "resource_plate",
+      "x": 930.5,
+      "y": 34.0,
+      "width": 193,
+      "height": 38,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "resource_2_icon",
+      "assetId": "coin",
+      "x": 857.0,
+      "y": 34.0,
+      "width": 26,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "resource_2"
+    },
+    {
+      "placementId": "resource_2_plus",
+      "assetId": "plus_round",
+      "x": 1003.5,
+      "y": 33.5,
+      "width": 29,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "resource_2"
+    },
+    {
+      "placementId": "mail",
+      "assetId": "utility_round",
+      "x": 1082.5,
+      "y": 36.0,
+      "width": 65,
+      "height": 60,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "mail_icon",
+      "assetId": "mail",
+      "x": 1082.5,
+      "y": 35.5,
+      "width": 29,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "mail"
+    },
+    {
+      "placementId": "mail_badge",
+      "assetId": "red_dot",
+      "x": 1105.5,
+      "y": 16.0,
+      "width": 13,
+      "height": 14,
+      "anchor": "center",
+      "zIndex": 21,
+      "parentId": "mail"
+    },
+    {
+      "placementId": "notice",
+      "assetId": "utility_round",
+      "x": 1157.5,
+      "y": 36.0,
+      "width": 65,
+      "height": 60,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "notice_icon",
+      "assetId": "notice",
+      "x": 1157.5,
+      "y": 35.5,
+      "width": 29,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "notice"
+    },
+    {
+      "placementId": "notice_badge",
+      "assetId": "red_dot",
+      "x": 1180.5,
+      "y": 16.0,
+      "width": 13,
+      "height": 14,
+      "anchor": "center",
+      "zIndex": 21,
+      "parentId": "notice"
+    },
+    {
+      "placementId": "menu",
+      "assetId": "utility_round",
+      "x": 1233.5,
+      "y": 36.0,
+      "width": 65,
+      "height": 60,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "menu_icon",
+      "assetId": "menu",
+      "x": 1233.5,
+      "y": 35.5,
+      "width": 29,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "menu"
+    },
+    {
+      "placementId": "menu_badge",
+      "assetId": "red_dot",
+      "x": 1256.0,
+      "y": 16.0,
+      "width": 14,
+      "height": 14,
+      "anchor": "center",
+      "zIndex": 21,
+      "parentId": "menu"
+    },
+    {
+      "placementId": "profile",
+      "assetId": "profile_paper",
+      "x": 205.5,
+      "y": 269.0,
+      "width": 295,
+      "height": 230,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "profile_header",
+      "assetId": "profile_header",
+      "x": 209.5,
+      "y": 157.5,
+      "width": 183,
+      "height": 35,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "profile"
+    },
+    {
+      "placementId": "rank_crest",
+      "assetId": "compass",
+      "x": 121.5,
+      "y": 226.0,
+      "width": 91,
+      "height": 96,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "profile"
+    },
+    {
+      "placementId": "rank_track",
+      "assetId": "rank_track",
+      "x": 254.5,
+      "y": 252.0,
+      "width": 143,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "profile"
+    },
+    {
+      "placementId": "rank_fill",
+      "assetId": "rank_fill",
+      "x": 221.0,
+      "y": 252.0,
+      "width": 66,
+      "height": 12,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "rank_track"
+    },
+    {
+      "placementId": "profile_actions",
+      "assetId": "profile_tray",
+      "x": 205.0,
+      "y": 324.5,
+      "width": 260,
+      "height": 87,
+      "anchor": "center",
+      "zIndex": 21,
+      "parentId": "profile"
+    },
+    {
+      "placementId": "profile_tile_0",
+      "assetId": "profile_tile",
+      "x": 109.0,
+      "y": 316.0,
+      "width": 52,
+      "height": 50,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "profile_actions"
+    },
+    {
+      "placementId": "profile_tile_0_icon",
+      "assetId": "trophy",
+      "x": 109.0,
+      "y": 315.5,
+      "width": 30,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "profile_tile_0"
+    },
+    {
+      "placementId": "profile_tile_1",
+      "assetId": "profile_tile",
+      "x": 173.5,
+      "y": 316.0,
+      "width": 51,
+      "height": 50,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "profile_actions"
+    },
+    {
+      "placementId": "profile_tile_1_icon",
+      "assetId": "book",
+      "x": 173.0,
+      "y": 315.5,
+      "width": 30,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "profile_tile_1"
+    },
+    {
+      "placementId": "profile_tile_2",
+      "assetId": "profile_tile",
+      "x": 237.5,
+      "y": 316.0,
+      "width": 51,
+      "height": 50,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "profile_actions"
+    },
+    {
+      "placementId": "profile_tile_2_icon",
+      "assetId": "crown",
+      "x": 238.0,
+      "y": 315.5,
+      "width": 30,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "profile_tile_2"
+    },
+    {
+      "placementId": "profile_tile_3",
+      "assetId": "profile_tile",
+      "x": 302.0,
+      "y": 316.0,
+      "width": 52,
+      "height": 50,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "profile_actions"
+    },
+    {
+      "placementId": "profile_tile_3_icon",
+      "assetId": "friends",
+      "x": 302.0,
+      "y": 315.5,
+      "width": 30,
+      "height": 29,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "profile_tile_3"
+    },
+    {
+      "placementId": "event_art",
+      "assetId": "festival",
+      "x": 629.5,
+      "y": 227.5,
+      "width": 387,
+      "height": 137,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "event_frame",
+      "assetId": "event_frame",
+      "x": 628.0,
+      "y": 226.5,
+      "width": 400,
+      "height": 149,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "event_art"
+    },
+    {
+      "placementId": "event_ribbon",
+      "assetId": "event_ribbon",
+      "x": 486.0,
+      "y": 163.5,
+      "width": 122,
+      "height": 35,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "event_frame"
+    },
+    {
+      "placementId": "event_dot_0",
+      "assetId": "dot_gold",
+      "x": 588.0,
+      "y": 315.5,
+      "width": 10,
+      "height": 11,
+      "anchor": "center",
+      "zIndex": 20
+    },
+    {
+      "placementId": "event_dot_1",
+      "assetId": "dot_gold",
+      "x": 610.5,
+      "y": 315.5,
+      "width": 11,
+      "height": 11,
+      "anchor": "center",
+      "zIndex": 20
+    },
+    {
+      "placementId": "event_dot_2",
+      "assetId": "dot_dark",
+      "x": 632.5,
+      "y": 315.5,
+      "width": 11,
+      "height": 11,
+      "anchor": "center",
+      "zIndex": 20
+    },
+    {
+      "placementId": "event_dot_3",
+      "assetId": "dot_dark",
+      "x": 654.5,
+      "y": 315.5,
+      "width": 11,
+      "height": 11,
+      "anchor": "center",
+      "zIndex": 20
+    },
+    {
+      "placementId": "event_dot_4",
+      "assetId": "dot_dark",
+      "x": 676.5,
+      "y": 315.5,
+      "width": 11,
+      "height": 11,
+      "anchor": "center",
+      "zIndex": 20
+    },
+    {
+      "placementId": "missions",
+      "assetId": "missions_paper",
+      "x": 1076.0,
+      "y": 278.5,
+      "width": 332,
+      "height": 247,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "mission_head",
+      "assetId": "mission_head",
+      "x": 1075.0,
+      "y": 179.5,
+      "width": 310,
+      "height": 35,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_0_track",
+      "assetId": "mission_track_full",
+      "x": 1028.5,
+      "y": 236.5,
+      "width": 199,
+      "height": 13,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_0_fill",
+      "assetId": "mission_fill",
+      "x": 1028.5,
+      "y": 236.5,
+      "width": 193,
+      "height": 7,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "mission_0_track"
+    },
+    {
+      "placementId": "mission_0_button",
+      "assetId": "claim_button",
+      "x": 1180.5,
+      "y": 224.0,
+      "width": 79,
+      "height": 36,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_1_divider",
+      "assetId": "mission_divider",
+      "x": 1076.0,
+      "y": 253.5,
+      "width": 300,
+      "height": 1,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_1_track",
+      "assetId": "mission_track_short",
+      "x": 999.0,
+      "y": 292.5,
+      "width": 140,
+      "height": 13,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_1_button",
+      "assetId": "move_button",
+      "x": 1180.5,
+      "y": 279.0,
+      "width": 79,
+      "height": 36,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_1_reward",
+      "assetId": "reward_square",
+      "x": 1110.0,
+      "y": 279.5,
+      "width": 46,
+      "height": 39,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_1_reward_icon",
+      "assetId": "gem_mini",
+      "x": 1109.5,
+      "y": 272.5,
+      "width": 21,
+      "height": 21,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "mission_1_reward"
+    },
+    {
+      "placementId": "mission_2_divider",
+      "assetId": "mission_divider",
+      "x": 1076.0,
+      "y": 308.5,
+      "width": 300,
+      "height": 1,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_2_track",
+      "assetId": "mission_track_short",
+      "x": 999.0,
+      "y": 347.5,
+      "width": 140,
+      "height": 13,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_2_button",
+      "assetId": "move_button",
+      "x": 1180.5,
+      "y": 334.0,
+      "width": 79,
+      "height": 36,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_2_reward",
+      "assetId": "reward_square",
+      "x": 1110.0,
+      "y": 334.5,
+      "width": 46,
+      "height": 39,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "mission_2_reward_icon",
+      "assetId": "coin_mini",
+      "x": 1109.5,
+      "y": 327.5,
+      "width": 21,
+      "height": 21,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "mission_2_reward"
+    },
+    {
+      "placementId": "claim_all",
+      "assetId": "claim_all",
+      "x": 1073.5,
+      "y": 386.5,
+      "width": 171,
+      "height": 41,
+      "anchor": "center",
+      "zIndex": 23,
+      "parentId": "missions"
+    },
+    {
+      "placementId": "gift",
+      "assetId": "side_button",
+      "x": 204.5,
+      "y": 513.0,
+      "width": 283,
+      "height": 102,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "gift_icon",
+      "assetId": "gift",
+      "x": 132.5,
+      "y": 508.5,
+      "width": 109,
+      "height": 109,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "gift"
+    },
+    {
+      "placementId": "gacha",
+      "assetId": "side_button",
+      "x": 1076.5,
+      "y": 513.0,
+      "width": 283,
+      "height": 102,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "gacha_icon",
+      "assetId": "orb",
+      "x": 1133.5,
+      "y": 508.5,
+      "width": 109,
+      "height": 109,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "gacha"
+    },
+    {
+      "placementId": "gift_alert",
+      "assetId": "red_badge",
+      "x": 315.0,
+      "y": 473.5,
+      "width": 32,
+      "height": 33,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "gift"
+    },
+    {
+      "placementId": "depart",
+      "assetId": "sortie",
+      "x": 640.0,
+      "y": 517.5,
+      "width": 368,
+      "height": 123,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "helm_crown",
+      "assetId": "helm",
+      "x": 640.0,
+      "y": 456.0,
+      "width": 140,
+      "height": 70,
+      "anchor": "center",
+      "zIndex": 8,
+      "parentId": "depart"
+    },
+    {
+      "placementId": "depart_seal",
+      "assetId": "seal",
+      "x": 640.5,
+      "y": 561.0,
+      "width": 53,
+      "height": 50,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "depart"
+    },
+    {
+      "placementId": "dock",
+      "assetId": "dock",
+      "x": 640.0,
+      "y": 661.0,
+      "width": 1274,
+      "height": 96,
+      "anchor": "center",
+      "zIndex": 10
+    },
+    {
+      "placementId": "nav_0",
+      "assetId": "nav_active",
+      "x": 170.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "dock"
+    },
+    {
+      "placementId": "nav_0_icon",
+      "assetId": "house",
+      "x": 112.5,
+      "y": 657.0,
+      "width": 65,
+      "height": 54,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "nav_0"
+    },
+    {
+      "placementId": "nav_selected_marker",
+      "assetId": "nav_selected_marker",
+      "x": 170.0,
+      "y": 617.0,
+      "width": 32,
+      "height": 32,
+      "anchor": "center",
+      "zIndex": 26,
+      "parentId": "nav_0"
+    },
+    {
+      "placementId": "nav_1",
+      "assetId": "nav_idle",
+      "x": 405.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "dock"
+    },
+    {
+      "placementId": "nav_1_icon",
+      "assetId": "wheel",
+      "x": 347.5,
+      "y": 657.0,
+      "width": 65,
+      "height": 54,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "nav_1"
+    },
+    {
+      "placementId": "nav_2",
+      "assetId": "nav_idle",
+      "x": 640.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "dock"
+    },
+    {
+      "placementId": "nav_2_icon",
+      "assetId": "shop",
+      "x": 582.5,
+      "y": 657.0,
+      "width": 65,
+      "height": 54,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "nav_2"
+    },
+    {
+      "placementId": "nav_3",
+      "assetId": "nav_idle",
+      "x": 875.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "dock"
+    },
+    {
+      "placementId": "nav_3_icon",
+      "assetId": "scroll",
+      "x": 817.5,
+      "y": 657.0,
+      "width": 65,
+      "height": 54,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "nav_3"
+    },
+    {
+      "placementId": "nav_4",
+      "assetId": "nav_idle",
+      "x": 1110.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 20,
+      "parentId": "dock"
+    },
+    {
+      "placementId": "nav_4_icon",
+      "assetId": "gear",
+      "x": 1052.5,
+      "y": 657.0,
+      "width": 65,
+      "height": 54,
+      "anchor": "center",
+      "zIndex": 24,
+      "parentId": "nav_4"
+    },
+    {
+      "placementId": "nav_0_frame",
+      "assetId": "nav_shared_frame",
+      "x": 170.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "nav_0"
+    },
+    {
+      "placementId": "nav_1_frame",
+      "assetId": "nav_shared_frame",
+      "x": 405.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "nav_1"
+    },
+    {
+      "placementId": "nav_2_frame",
+      "assetId": "nav_shared_frame",
+      "x": 640.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "nav_2"
+    },
+    {
+      "placementId": "nav_3_frame",
+      "assetId": "nav_shared_frame",
+      "x": 875.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "nav_3"
+    },
+    {
+      "placementId": "nav_4_frame",
+      "assetId": "nav_shared_frame",
+      "x": 1110.0,
+      "y": 660.0,
+      "width": 222,
+      "height": 88,
+      "anchor": "center",
+      "zIndex": 22,
+      "parentId": "nav_4"
+    }
+  ],
+  "contentOverlays": [
+    {
+      "overlayId": "player",
+      "kind": "text",
+      "targetPlacementId": "header_profile",
+      "sampleText": "航路管理者",
+      "x": 207.0,
+      "y": 35.0,
+      "width": 176,
+      "height": 28,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "left",
+      "valign": "middle",
+      "fontSize": 23,
+      "lineHeight": 25,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 96.0,
+        "y": 7.0,
+        "width": 176,
+        "height": 28
+      }
+    },
+    {
+      "overlayId": "level",
+      "kind": "text",
+      "targetPlacementId": "header_profile",
+      "sampleText": "Lv. 28",
+      "x": 145.5,
+      "y": 63.5,
+      "width": 53,
+      "height": 25,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "left",
+      "valign": "middle",
+      "fontSize": 15,
+      "lineHeight": 16,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 96.0,
+        "y": 37.0,
+        "width": 53,
+        "height": 25
+      }
+    },
+    {
+      "overlayId": "hud_exp",
+      "kind": "text",
+      "targetPlacementId": "hud_xp_track",
+      "sampleText": "62%",
+      "x": 276.5,
+      "y": 62.5,
+      "width": 39,
+      "height": 13,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 12,
+      "lineHeight": 13,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 84.0,
+        "y": 1.0,
+        "width": 39,
+        "height": 13
+      }
+    },
+    {
+      "overlayId": "resource_0_amount",
+      "kind": "text",
+      "targetPlacementId": "resource_0",
+      "sampleText": "120/120",
+      "x": 508.5,
+      "y": 33.5,
+      "width": 107,
+      "height": 25,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 21,
+      "lineHeight": 22,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 41.0,
+        "y": 6.0,
+        "width": 107,
+        "height": 25
+      }
+    },
+    {
+      "overlayId": "resource_0_plus_mark",
+      "kind": "text",
+      "targetPlacementId": "resource_0_plus",
+      "sampleText": "+",
+      "x": 583.5,
+      "y": 33.0,
+      "width": 15,
+      "height": 22,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 18,
+      "lineHeight": 19,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 7.0,
+        "y": 3.0,
+        "width": 15,
+        "height": 22
+      }
+    },
+    {
+      "overlayId": "resource_1_amount",
+      "kind": "text",
+      "targetPlacementId": "resource_1",
+      "sampleText": "2,450",
+      "x": 718.0,
+      "y": 33.5,
+      "width": 108,
+      "height": 25,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 21,
+      "lineHeight": 22,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 40.0,
+        "y": 6.0,
+        "width": 108,
+        "height": 25
+      }
+    },
+    {
+      "overlayId": "resource_1_plus_mark",
+      "kind": "text",
+      "targetPlacementId": "resource_1_plus",
+      "sampleText": "+",
+      "x": 793.0,
+      "y": 33.0,
+      "width": 16,
+      "height": 22,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 18,
+      "lineHeight": 19,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 6.0,
+        "y": 3.0,
+        "width": 16,
+        "height": 22
+      }
+    },
+    {
+      "overlayId": "resource_2_amount",
+      "kind": "text",
+      "targetPlacementId": "resource_2",
+      "sampleText": "128,750",
+      "x": 928.5,
+      "y": 33.5,
+      "width": 107,
+      "height": 25,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 21,
+      "lineHeight": 22,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 41.0,
+        "y": 6.0,
+        "width": 107,
+        "height": 25
+      }
+    },
+    {
+      "overlayId": "resource_2_plus_mark",
+      "kind": "text",
+      "targetPlacementId": "resource_2_plus",
+      "sampleText": "+",
+      "x": 1003.5,
+      "y": 33.0,
+      "width": 15,
+      "height": 22,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 18,
+      "lineHeight": 19,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 7.0,
+        "y": 3.0,
+        "width": 15,
+        "height": 22
+      }
+    },
+    {
+      "overlayId": "profile_title",
+      "kind": "text",
+      "targetPlacementId": "profile_header",
+      "sampleText": "プレイヤー情報",
+      "x": 210.0,
+      "y": 157.0,
+      "width": 142,
+      "height": 24,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 17,
+      "lineHeight": 18,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 21.0,
+        "y": 5.0,
+        "width": 142,
+        "height": 24
+      }
+    },
+    {
+      "overlayId": "rank_t",
+      "kind": "text",
+      "targetPlacementId": "profile",
+      "sampleText": "航路ランク",
+      "x": 226.0,
+      "y": 200.5,
+      "width": 106,
+      "height": 25,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 15,
+      "lineHeight": 16,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 115.0,
+        "y": 34.0,
+        "width": 106,
+        "height": 25
+      }
+    },
+    {
+      "overlayId": "rank",
+      "kind": "text",
+      "targetPlacementId": "profile",
+      "sampleText": "ブロンズIII",
+      "x": 244.5,
+      "y": 226.5,
+      "width": 147,
+      "height": 31,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 19,
+      "lineHeight": 20,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 113.0,
+        "y": 57.0,
+        "width": 147,
+        "height": 31
+      }
+    },
+    {
+      "overlayId": "rank_progress",
+      "kind": "text",
+      "targetPlacementId": "rank_track",
+      "sampleText": "480/1,000",
+      "x": 255.5,
+      "y": 253.0,
+      "width": 109,
+      "height": 12,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 18.0,
+        "y": 5.0,
+        "width": 109,
+        "height": 12
+      }
+    },
+    {
+      "overlayId": "profile_tile_0_label",
+      "kind": "text",
+      "targetPlacementId": "profile_actions",
+      "sampleText": "実績",
+      "x": 109.0,
+      "y": 353.5,
+      "width": 58,
+      "height": 19,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 5.0,
+        "y": 63.0,
+        "width": 58,
+        "height": 19
+      }
+    },
+    {
+      "overlayId": "profile_tile_1_label",
+      "kind": "text",
+      "targetPlacementId": "profile_actions",
+      "sampleText": "図鑑",
+      "x": 173.5,
+      "y": 353.5,
+      "width": 57,
+      "height": 19,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 70.0,
+        "y": 63.0,
+        "width": 57,
+        "height": 19
+      }
+    },
+    {
+      "overlayId": "profile_tile_2_label",
+      "kind": "text",
+      "targetPlacementId": "profile_actions",
+      "sampleText": "ランキング",
+      "x": 237.5,
+      "y": 353.5,
+      "width": 57,
+      "height": 19,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 134.0,
+        "y": 63.0,
+        "width": 57,
+        "height": 19
+      }
+    },
+    {
+      "overlayId": "profile_tile_3_label",
+      "kind": "text",
+      "targetPlacementId": "profile_actions",
+      "sampleText": "フレンド",
+      "x": 302.0,
+      "y": 353.5,
+      "width": 58,
+      "height": 19,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 198.0,
+        "y": 63.0,
+        "width": 58,
+        "height": 19
+      }
+    },
+    {
+      "overlayId": "event_live",
+      "kind": "text",
+      "targetPlacementId": "event_ribbon",
+      "sampleText": "開催中！",
+      "x": 475.0,
+      "y": 163.0,
+      "width": 70,
+      "height": 24,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 17,
+      "lineHeight": 18,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 15.0,
+        "y": 5.0,
+        "width": 70,
+        "height": 24
+      }
+    },
+    {
+      "overlayId": "event_headline",
+      "kind": "text",
+      "targetPlacementId": "event_art",
+      "sampleText": "青空交易祭",
+      "x": 640.5,
+      "y": 220.5,
+      "width": 233,
+      "height": 47,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 37,
+      "lineHeight": 40,
+      "color": "#ffdf80",
+      "maxLines": 1,
+      "slot": {
+        "x": 88.0,
+        "y": 38.0,
+        "width": 233,
+        "height": 47
+      },
+      "strokeColor": "#132039",
+      "strokeWidth": 3
+    },
+    {
+      "overlayId": "event_copy",
+      "kind": "text",
+      "targetPlacementId": "event_art",
+      "sampleText": "限定スキンや豪華報酬をGET！",
+      "x": 644.5,
+      "y": 257.0,
+      "width": 253,
+      "height": 24,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 15,
+      "lineHeight": 16,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 82.0,
+        "y": 86.0,
+        "width": 253,
+        "height": 24
+      },
+      "strokeColor": "#132039",
+      "strokeWidth": 3
+    },
+    {
+      "overlayId": "missions_title",
+      "kind": "text",
+      "targetPlacementId": "mission_head",
+      "sampleText": "デイリー任務",
+      "x": 999.5,
+      "y": 178.0,
+      "width": 119,
+      "height": 24,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "left",
+      "valign": "middle",
+      "fontSize": 18,
+      "lineHeight": 19,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 20.0,
+        "y": 4.0,
+        "width": 119,
+        "height": 24
+      }
+    },
+    {
+      "overlayId": "reset_label",
+      "kind": "text",
+      "targetPlacementId": "mission_head",
+      "sampleText": "リセットまで",
+      "x": 1114.0,
+      "y": 178.0,
+      "width": 70,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "right",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 159.0,
+        "y": 6.0,
+        "width": 70,
+        "height": 20
+      }
+    },
+    {
+      "overlayId": "reset_time",
+      "kind": "text",
+      "targetPlacementId": "mission_head",
+      "sampleText": "12:34:56",
+      "x": 1185.5,
+      "y": 178.0,
+      "width": 55,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "right",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#62daff",
+      "maxLines": 1,
+      "slot": {
+        "x": 238.0,
+        "y": 6.0,
+        "width": 55,
+        "height": 20
+      }
+    },
+    {
+      "overlayId": "mission_0_name",
+      "kind": "text",
+      "targetPlacementId": "missions",
+      "sampleText": "デイリーログイン",
+      "x": 1015.5,
+      "y": 214.5,
+      "width": 173,
+      "height": 21,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "left",
+      "valign": "middle",
+      "fontSize": 13,
+      "lineHeight": 14,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 19.0,
+        "y": 49.0,
+        "width": 173,
+        "height": 21
+      }
+    },
+    {
+      "overlayId": "mission_0_count",
+      "kind": "text",
+      "targetPlacementId": "missions",
+      "sampleText": "1/1",
+      "x": 1116.5,
+      "y": 215.0,
+      "width": 31,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "right",
+      "valign": "middle",
+      "fontSize": 13,
+      "lineHeight": 14,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 191.0,
+        "y": 50.0,
+        "width": 31,
+        "height": 20
+      }
+    },
+    {
+      "overlayId": "mission_0_action",
+      "kind": "text",
+      "targetPlacementId": "mission_0_button",
+      "sampleText": "受け取る",
+      "x": 1181.0,
+      "y": 224.0,
+      "width": 70,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 16,
+      "lineHeight": 17,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 5.0,
+        "y": 5.0,
+        "width": 70,
+        "height": 26
+      }
+    },
+    {
+      "overlayId": "mission_1_name",
+      "kind": "text",
+      "targetPlacementId": "missions",
+      "sampleText": "艦隊を1回出航させる",
+      "x": 1015.5,
+      "y": 270.0,
+      "width": 173,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "left",
+      "valign": "middle",
+      "fontSize": 13,
+      "lineHeight": 14,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 19.0,
+        "y": 105.0,
+        "width": 173,
+        "height": 20
+      }
+    },
+    {
+      "overlayId": "mission_1_count",
+      "kind": "text",
+      "targetPlacementId": "mission_1_track",
+      "sampleText": "0/1",
+      "x": 998.0,
+      "y": 292.5,
+      "width": 52,
+      "height": 13,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 43.0,
+        "y": 0.0,
+        "width": 52,
+        "height": 13
+      }
+    },
+    {
+      "overlayId": "mission_1_action",
+      "kind": "text",
+      "targetPlacementId": "mission_1_button",
+      "sampleText": "移動",
+      "x": 1181.0,
+      "y": 279.0,
+      "width": 70,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 16,
+      "lineHeight": 17,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 5.0,
+        "y": 5.0,
+        "width": 70,
+        "height": 26
+      }
+    },
+    {
+      "overlayId": "mission_1_reward_value",
+      "kind": "text",
+      "targetPlacementId": "mission_1_reward",
+      "sampleText": "×30",
+      "x": 1110.0,
+      "y": 289.0,
+      "width": 36,
+      "height": 12,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 9,
+      "lineHeight": 10,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 5,
+        "y": 23.0,
+        "width": 36,
+        "height": 12
+      }
+    },
+    {
+      "overlayId": "mission_2_name",
+      "kind": "text",
+      "targetPlacementId": "missions",
+      "sampleText": "ショップで1回購入する",
+      "x": 1015.5,
+      "y": 325.0,
+      "width": 173,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "left",
+      "valign": "middle",
+      "fontSize": 13,
+      "lineHeight": 14,
+      "color": "#332216",
+      "maxLines": 1,
+      "slot": {
+        "x": 19.0,
+        "y": 160.0,
+        "width": 173,
+        "height": 20
+      }
+    },
+    {
+      "overlayId": "mission_2_count",
+      "kind": "text",
+      "targetPlacementId": "mission_2_track",
+      "sampleText": "0/1",
+      "x": 998.0,
+      "y": 347.5,
+      "width": 52,
+      "height": 13,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 11,
+      "lineHeight": 12,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 43.0,
+        "y": 0.0,
+        "width": 52,
+        "height": 13
+      }
+    },
+    {
+      "overlayId": "mission_2_action",
+      "kind": "text",
+      "targetPlacementId": "mission_2_button",
+      "sampleText": "移動",
+      "x": 1181.0,
+      "y": 334.0,
+      "width": 70,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 16,
+      "lineHeight": 17,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 5.0,
+        "y": 5.0,
+        "width": 70,
+        "height": 26
+      }
+    },
+    {
+      "overlayId": "mission_2_reward_value",
+      "kind": "text",
+      "targetPlacementId": "mission_2_reward",
+      "sampleText": "×10,000",
+      "x": 1110.0,
+      "y": 344.0,
+      "width": 36,
+      "height": 12,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 9,
+      "lineHeight": 10,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 5,
+        "y": 23.0,
+        "width": 36,
+        "height": 12
+      }
+    },
+    {
+      "overlayId": "all_label",
+      "kind": "text",
+      "targetPlacementId": "claim_all",
+      "sampleText": "すべて受け取る",
+      "x": 1073.5,
+      "y": 386.0,
+      "width": 141,
+      "height": 26,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 17,
+      "lineHeight": 18,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 15.0,
+        "y": 7.0,
+        "width": 141,
+        "height": 26
+      }
+    },
+    {
+      "overlayId": "gift_label",
+      "kind": "text",
+      "targetPlacementId": "gift",
+      "sampleText": "ギフト",
+      "x": 261.0,
+      "y": 497.0,
+      "width": 130,
+      "height": 40,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 28,
+      "lineHeight": 30,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 133.0,
+        "y": 15.0,
+        "width": 130,
+        "height": 40
+      }
+    },
+    {
+      "overlayId": "gift_copy",
+      "kind": "text",
+      "targetPlacementId": "gift",
+      "sampleText": "受け取り可能",
+      "x": 261.5,
+      "y": 527.5,
+      "width": 131,
+      "height": 19,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 15,
+      "lineHeight": 16,
+      "color": "#ffdf80",
+      "maxLines": 1,
+      "slot": {
+        "x": 133.0,
+        "y": 56.0,
+        "width": 131,
+        "height": 19
+      }
+    },
+    {
+      "overlayId": "gacha_label",
+      "kind": "text",
+      "targetPlacementId": "gacha",
+      "sampleText": "ガチャ",
+      "x": 1009.0,
+      "y": 497.0,
+      "width": 130,
+      "height": 40,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 28,
+      "lineHeight": 30,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 9.0,
+        "y": 15.0,
+        "width": 130,
+        "height": 40
+      }
+    },
+    {
+      "overlayId": "gacha_copy",
+      "kind": "text",
+      "targetPlacementId": "gacha",
+      "sampleText": "新しい出会いが",
+      "x": 1009.5,
+      "y": 527.5,
+      "width": 131,
+      "height": 19,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 15,
+      "lineHeight": 16,
+      "color": "#ffdf80",
+      "maxLines": 1,
+      "slot": {
+        "x": 9.0,
+        "y": 56.0,
+        "width": 131,
+        "height": 19
+      }
+    },
+    {
+      "overlayId": "gacha_copy2",
+      "kind": "text",
+      "targetPlacementId": "gacha",
+      "sampleText": "待っています",
+      "x": 1009.5,
+      "y": 547.0,
+      "width": 131,
+      "height": 20,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 15,
+      "lineHeight": 16,
+      "color": "#ffdf80",
+      "maxLines": 1,
+      "slot": {
+        "x": 9.0,
+        "y": 75.0,
+        "width": 131,
+        "height": 20
+      }
+    },
+    {
+      "overlayId": "gift_count",
+      "kind": "text",
+      "targetPlacementId": "gift_alert",
+      "sampleText": "3",
+      "x": 315.5,
+      "y": 473.0,
+      "width": 19,
+      "height": 24,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 19,
+      "lineHeight": 20,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 7.0,
+        "y": 4.0,
+        "width": 19,
+        "height": 24
+      }
+    },
+    {
+      "overlayId": "depart_label",
+      "kind": "text",
+      "targetPlacementId": "depart",
+      "sampleText": "出航する",
+      "x": 638.0,
+      "y": 517.0,
+      "width": 188,
+      "height": 54,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 44,
+      "lineHeight": 47,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 88.0,
+        "y": 34.0,
+        "width": 188,
+        "height": 54
+      }
+    },
+    {
+      "overlayId": "nav_0_label",
+      "kind": "text",
+      "targetPlacementId": "nav_0",
+      "sampleText": "ホーム",
+      "x": 216.0,
+      "y": 659.5,
+      "width": 110,
+      "height": 37,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 24,
+      "lineHeight": 26,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 102.0,
+        "y": 25.0,
+        "width": 110,
+        "height": 37
+      },
+      "strokeColor": "#172837",
+      "strokeWidth": 2
+    },
+    {
+      "overlayId": "nav_1_label",
+      "kind": "text",
+      "targetPlacementId": "nav_1",
+      "sampleText": "艦隊",
+      "x": 451.0,
+      "y": 659.5,
+      "width": 110,
+      "height": 37,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 24,
+      "lineHeight": 26,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 102.0,
+        "y": 25.0,
+        "width": 110,
+        "height": 37
+      },
+      "strokeColor": "#172837",
+      "strokeWidth": 2
+    },
+    {
+      "overlayId": "nav_2_label",
+      "kind": "text",
+      "targetPlacementId": "nav_2",
+      "sampleText": "ショップ",
+      "x": 686.0,
+      "y": 659.5,
+      "width": 110,
+      "height": 37,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 24,
+      "lineHeight": 26,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 102.0,
+        "y": 25.0,
+        "width": 110,
+        "height": 37
+      },
+      "strokeColor": "#172837",
+      "strokeWidth": 2
+    },
+    {
+      "overlayId": "nav_3_label",
+      "kind": "text",
+      "targetPlacementId": "nav_3",
+      "sampleText": "任務",
+      "x": 921.0,
+      "y": 659.5,
+      "width": 110,
+      "height": 37,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 24,
+      "lineHeight": 26,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 102.0,
+        "y": 25.0,
+        "width": 110,
+        "height": 37
+      },
+      "strokeColor": "#172837",
+      "strokeWidth": 2
+    },
+    {
+      "overlayId": "nav_4_label",
+      "kind": "text",
+      "targetPlacementId": "nav_4",
+      "sampleText": "設定",
+      "x": 1156.0,
+      "y": 659.5,
+      "width": 110,
+      "height": 37,
+      "anchor": "center",
+      "zIndex": 60,
+      "align": "center",
+      "valign": "middle",
+      "fontSize": 24,
+      "lineHeight": 26,
+      "color": "#fff0d3",
+      "maxLines": 1,
+      "slot": {
+        "x": 102.0,
+        "y": 25.0,
+        "width": 110,
+        "height": 37
+      },
+      "strokeColor": "#172837",
+      "strokeWidth": 2
+    }
+  ],
+  "assets": [
+    {
+      "assetId": "sky_port",
+      "assetType": "background",
+      "role": "backdrop",
+      "purpose": "backdrop",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": false,
+        "sizes": [
+          "1280x720"
+        ]
+      }
+    },
+    {
+      "assetId": "name_plate",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "header_profile",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "305x67"
+        ]
+      }
+    },
+    {
+      "assetId": "anchor",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "anchor",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "108x95"
+        ]
+      }
+    },
+    {
+      "assetId": "hud_track",
+      "assetType": "panel",
+      "role": "track",
+      "purpose": "hud_xp_track",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "127x15"
+        ]
+      }
+    },
+    {
+      "assetId": "hud_fill",
+      "assetType": "panel",
+      "role": "fill",
+      "purpose": "hud_xp_fill",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "77x9"
+        ]
+      }
+    },
+    {
+      "assetId": "resource_plate",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "resource_0",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "192x38",
+          "193x38"
+        ]
+      }
+    },
+    {
+      "assetId": "bolt",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "resource_0_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "26x26"
+        ]
+      }
+    },
+    {
+      "assetId": "plus_round",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "resource_0_plus",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "29x29"
+        ]
+      }
+    },
+    {
+      "assetId": "gem",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "resource_1_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "26x26"
+        ]
+      }
+    },
+    {
+      "assetId": "coin",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "resource_2_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "26x26"
+        ]
+      }
+    },
+    {
+      "assetId": "utility_round",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "mail",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "3つで共通の丸い本体。通知点は焼き込まない。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "65x60"
+        ]
+      }
+    },
+    {
+      "assetId": "mail",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "mail_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "29x29"
+        ]
+      }
+    },
+    {
+      "assetId": "red_dot",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "mail_badge",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "通知があるときだけ表示。丸ボタンの右上に別配置し、他のボタンは動かさない。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "13x14",
+          "14x14"
+        ]
+      }
+    },
+    {
+      "assetId": "notice",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "notice_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "29x29"
+        ]
+      }
+    },
+    {
+      "assetId": "menu",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "menu_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "29x29"
+        ]
+      }
+    },
+    {
+      "assetId": "profile_paper",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "profile",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "295x230"
+        ]
+      }
+    },
+    {
+      "assetId": "profile_header",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "profile_header",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "183x35"
+        ]
+      }
+    },
+    {
+      "assetId": "compass",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "rank_crest",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "91x96"
+        ]
+      }
+    },
+    {
+      "assetId": "rank_track",
+      "assetType": "panel",
+      "role": "track",
+      "purpose": "rank_track",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "数字用の中央面を空ける。上下3pxの縁を越えて装飾を伸ばさない。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "143x20"
+        ]
+      }
+    },
+    {
+      "assetId": "rank_fill",
+      "assetType": "panel",
+      "role": "fill",
+      "purpose": "rank_fill",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "66x12"
+        ]
+      }
+    },
+    {
+      "assetId": "profile_tray",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "profile_actions",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "薄い暖色の色差だけで操作群をまとめる。縁、ベベル、金具、角飾りなし。外枠と接続しない。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "260x87"
+        ]
+      }
+    },
+    {
+      "assetId": "profile_tile",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "profile_tile_0",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "52x50",
+          "51x50"
+        ]
+      }
+    },
+    {
+      "assetId": "trophy",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "profile_tile_0_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "30x29"
+        ]
+      }
+    },
+    {
+      "assetId": "book",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "profile_tile_1_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "30x29"
+        ]
+      }
+    },
+    {
+      "assetId": "crown",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "profile_tile_2_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "30x29"
+        ]
+      }
+    },
+    {
+      "assetId": "friends",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "profile_tile_3_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "30x29"
+        ]
+      }
+    },
+    {
+      "assetId": "festival",
+      "assetType": "illustration",
+      "role": "illustration",
+      "purpose": "event_art",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": false,
+        "sizes": [
+          "387x137"
+        ]
+      }
+    },
+    {
+      "assetId": "event_frame",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "event_frame",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "400x149"
+        ]
+      }
+    },
+    {
+      "assetId": "event_ribbon",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "event_ribbon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "122x35"
+        ]
+      }
+    },
+    {
+      "assetId": "dot_gold",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "event_dot_0",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "10x11",
+          "11x11"
+        ]
+      }
+    },
+    {
+      "assetId": "dot_dark",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "event_dot_2",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "11x11"
+        ]
+      }
+    },
+    {
+      "assetId": "missions_paper",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "missions",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "332x247"
+        ]
+      }
+    },
+    {
+      "assetId": "mission_head",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "mission_head",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "細い暗紺の帯。左右の文字領域に金具、巻き込み、装飾の張り出しなし。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "310x35"
+        ]
+      }
+    },
+    {
+      "assetId": "mission_track_full",
+      "assetType": "panel",
+      "role": "track",
+      "purpose": "mission_0_track",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "199x13"
+        ]
+      }
+    },
+    {
+      "assetId": "mission_fill",
+      "assetType": "panel",
+      "role": "fill",
+      "purpose": "mission_0_fill",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "193x7"
+        ]
+      }
+    },
+    {
+      "assetId": "claim_button",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "mission_0_button",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "79x36"
+        ]
+      }
+    },
+    {
+      "assetId": "mission_divider",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "mission_1_divider",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "共通の紙面に載る細く控えめな罫線。額縁、帯、影なし。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": false,
+        "sizes": [
+          "300x1"
+        ]
+      }
+    },
+    {
+      "assetId": "mission_track_short",
+      "assetType": "panel",
+      "role": "track",
+      "purpose": "mission_1_track",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "140x13"
+        ]
+      }
+    },
+    {
+      "assetId": "move_button",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "mission_1_button",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "79x36"
+        ]
+      }
+    },
+    {
+      "assetId": "reward_square",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "mission_1_reward",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "46x39"
+        ]
+      }
+    },
+    {
+      "assetId": "gem_mini",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "mission_1_reward_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "21x21"
+        ]
+      }
+    },
+    {
+      "assetId": "coin_mini",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "mission_2_reward_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "21x21"
+        ]
+      }
+    },
+    {
+      "assetId": "claim_all",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "claim_all",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "171x41"
+        ]
+      }
+    },
+    {
+      "assetId": "side_button",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "gift",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "283x102"
+        ]
+      }
+    },
+    {
+      "assetId": "gift",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "gift_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "109x109"
+        ]
+      }
+    },
+    {
+      "assetId": "orb",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "gacha_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "109x109"
+        ]
+      }
+    },
+    {
+      "assetId": "red_badge",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "gift_alert",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "32x33"
+        ]
+      }
+    },
+    {
+      "assetId": "sortie",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "depart",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "青い内面に文字を載せる。翼・上下の紋章は青い面の中心に含めない。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "368x123"
+        ]
+      }
+    },
+    {
+      "assetId": "helm",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "helm_crown",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "140x70"
+        ]
+      }
+    },
+    {
+      "assetId": "seal",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "depart_seal",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "53x50"
+        ]
+      }
+    },
+    {
+      "assetId": "dock",
+      "assetType": "panel",
+      "role": "panel",
+      "purpose": "dock",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "1274x96"
+        ]
+      }
+    },
+    {
+      "assetId": "nav_active",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "ナビの内側の地",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "共通枠の内側だけを埋める。金縁・マーカー・文字なし。選択は落ち着いた青緑、非選択は暗い暖色。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "222x88"
+        ]
+      }
+    },
+    {
+      "assetId": "house",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "nav_0_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "65x54"
+        ]
+      }
+    },
+    {
+      "assetId": "nav_selected_marker",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "nav_selected_marker",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "選択時だけ表示する独立したひし形。ベースの高さや位置は変えない。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "32x32"
+        ]
+      }
+    },
+    {
+      "assetId": "nav_idle",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "ナビの内側の地",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "共通枠の内側だけを埋める。金縁・マーカー・文字なし。選択は落ち着いた青緑、非選択は暗い暖色。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "222x88"
+        ]
+      }
+    },
+    {
+      "assetId": "wheel",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "nav_1_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "65x54"
+        ]
+      }
+    },
+    {
+      "assetId": "shop",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "nav_2_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "65x54"
+        ]
+      }
+    },
+    {
+      "assetId": "scroll",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "nav_3_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "65x54"
+        ]
+      }
+    },
+    {
+      "assetId": "gear",
+      "assetType": "icon",
+      "role": "icon",
+      "purpose": "nav_4_icon",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "蒼空、真鍮、生成り。参照画像のシルエットと装飾位置を維持"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "65x54"
+        ]
+      }
+    },
+    {
+      "assetId": "nav_shared_frame",
+      "assetType": "button",
+      "role": "button",
+      "purpose": "全タブ共通枠",
+      "renderGroup": "home",
+      "visualPriority": "high",
+      "styleNotes": [
+        "222×88px原寸、透明な開口、真鍮の直線部4pxを四辺で維持。四隅は同じ丸み。マーカーなし。"
+      ],
+      "functionNotes": [
+        "文字は独立"
+      ],
+      "exportRequirements": {
+        "format": "png",
+        "transparent": true,
+        "sizes": [
+          "222x88"
+        ]
+      }
+    }
+  ],
+  "assemblyPolicy": {
+    "layoutSafetyPolicy": {
+      "allowedOverlaps": [
+        {
+          "source": "nav_selected_marker",
+          "target": "nav_shared_frame",
+          "reason": "独立した選択マーカーを選択タブの共通枠上端に重ねる。"
+        }
+      ]
+    }
+  }
+}
