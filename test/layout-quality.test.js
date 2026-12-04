@@ -417,3 +417,35 @@ test("backdrop placements are excluded from overlap checks", () => {
   assert.ok(!codes(review).includes("overlap_undeclared"));
   assert.equal(review.summary.failCount, 0);
 });
+
+test("text slots warn on the declared painted frame of their direct target", () => {
+  const root = placement("panel", "panel_asset", 150, 100, 200, 100);
+  const button = placement("button", "button_asset", 75, 100, 35, 30);
+  const text = (overlayId, targetPlacementId, x, y, width) => ({
+    overlayId,
+    kind: "text",
+    targetPlacementId,
+    slot: { x, y, width, height: 20 },
+    sampleText: "OK",
+    fontSize: 12
+  });
+  const review = buildLayoutReview(makeInput({
+    placements: [root, button],
+    assets: [asset("panel_asset"), asset("button_asset")],
+    compositionGroups: [{
+      groupId: "panel_group",
+      rootPlacementId: "panel",
+      frameInset: { top: 8, right: 20, bottom: 8, left: 10 },
+      contentInset: 30
+    }],
+    contentOverlays: [
+      text("over_frame", "panel", 145, 15, 40),
+      text("header", "panel", 10, 8, 40),
+      text("button_label", "button", 0, 5, 35)
+    ]
+  }));
+  const warnings = review.checks.filter((check) => check.code === "overlay_overlaps_frame");
+  assert.equal(warnings.length, 1);
+  assert.equal(warnings[0].status, "warn");
+  assert.match(warnings[0].message, /over_frame.*right/);
+});
