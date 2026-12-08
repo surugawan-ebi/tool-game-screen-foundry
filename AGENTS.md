@@ -6,9 +6,14 @@ Read `README.md`, `CONTRIBUTING.md`, the relevant documents in `docs/`, and
 ## Scope and collaboration
 
 - Keep changes focused on the requested task and preserve unrelated local changes.
-- Use the agent and tools available to the contributor; no particular model or private service is required.
-- When independent work can be delegated, give each contributor a bounded scope and avoid concurrent edits to the same files or shared GUI sessions.
-- Independently review delegated changes and run relevant checks before reporting completion.
+- The primary agent keeps the model and reasoning setting selected for the session and owns scope, integration, final verification, and reporting.
+- Choose how to handle the work based on its scope. These examples describe work done in this repository and do not require delegation.
+  - **Direct:** Handle short changes and tightly coupled steps together, especially when they share the same screen contract or GUI state. Example: moving the Sky Port Atlas departure label up 3 px and verifying the localized screenshot difference.
+  - **Luna:** Delegate a bounded, independent text or structured-data review when the main task can continue in parallel. Example: auditing the Sky Port Atlas checklist against the documented wireframe, asset, and assembly gates.
+  - **Terra:** Delegate a bounded visual comparison of already captured images when a second set of eyes can check a concrete visual question. Example: comparing the approved and assembled Sky Port Atlas departure button for silhouette and ornament placement.
+- For delegation, explicitly select Luna or Terra at launch using an exact model ID or a launcher definition pinned to that model. Use another model only when the user explicitly selects it for that task. Prompt-only naming, inheriting the primary model, automatic escalation, launches that only verify model availability, recursive delegation, and forwarding to another Koe are prohibited.
+- Give each delegate a bounded scope, inputs, expected evidence, and verification criteria. Avoid concurrent edits to the same files or shared GUI session. The primary agent independently reviews delegated results and runs the relevant checks.
+- If the requested model cannot be selected, proceed directly. Preserve any applicable independent review requirement and use an authorized independent reviewer where available. If no authorized independent reviewer can satisfy it, hold the affected step and report the blocker.
 - Follow the user's authorization and the execution environment's approval rules for Git publication and other external writes. Do not bypass a denied operation.
 
 ## Project contracts
